@@ -21,6 +21,7 @@ Before joining Virginia Tech, I received my M.S. in Computer Science from **Arka
 
 <div class="news" markdown="1">
 
+- <span class="news-date">[Nov. 2026]</span> Our work on <a href="https://arxiv.org/abs/2609.09794">private split fine-tuning for LLMs</a> will be presented at <a class="news-venue" href="https://www.nvidia.com/gtc/dc/">NVIDIA GTC DC 2026</a> (poster).
 - <span class="news-date">[Sept. 2026]</span> Our work on radar-enabled emergency communication was accepted to <a class="news-venue" href="https://milcom2026.ieee-milcom.org/">IEEE MILCOM 2026</a>.
 - <span class="news-date">[Aug. 2026]</span> <span class="news-title">SKYNET</span>, our work on workflow anomaly detection for agentic AI, was accepted to <a class="news-venue" href="https://www.sigmobile.org/mobihoc/2026/">ACM MobiHoc 2026</a>.
 - <span class="news-date">[May&ndash;Aug. 2026]</span> I spent the summer as a Research Intern with the Cryptography Group at <a class="news-venue" href="https://www.microsoft.com/en-us/research/">Microsoft Research</a> (Redmond, WA), collaborating with the Windows team on security and privacy for agentic AI systems.

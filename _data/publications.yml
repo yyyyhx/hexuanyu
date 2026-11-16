@@ -68,7 +68,6 @@ main:
     venue: "IEEE Military Communications Conference (MILCOM)"
     year: 2026
     pdf: https://arxiv.org/abs/2609.06801
-    notes: "To appear"
 
   - title: "Privacy-Preserving Split Learning for Federated LLM Fine-Tuning"
     authors: "Heng Jin, Chaoyu Zhang, <strong class=\"my-name\">Hexuan Yu</strong>, Wenjing Lou, Y. Thomas Hou"
