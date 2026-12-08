@@ -5,6 +5,7 @@ main:
     venue: "IEEE International Conference on Computer Communications (INFOCOM)"
     year: 2027
     notes: "To appear"
+    accept_stat: "400/2,388 papers accepted (16.8%)."
 
   - title: "MINIM: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization"
     authors: "<strong class=\"my-name is-first-author\">Hexuan Yu</strong>, Chaoyu Zhang, Heng Jin, Shanghao Shi, Ning Zhang, Y. Thomas Hou, Wenjing Lou"
