@@ -21,6 +21,7 @@ Before joining Virginia Tech, I received my M.S. in Computer Science from **Arka
 
 <div class="news" markdown="1">
 
+- <span class="news-date">[Dec. 2026]</span> My summer research project at <a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a>, <span class="news-title">AgentCreds</span>, was accepted to <a class="news-venue" href="https://www.usenix.org/conference/usenixsecurity27">USENIX Security 2027</a>.
 - <span class="news-date">[Dec. 2026]</span> Our work on Bitcoin connection hijacking via Wi-Fi MAC-layer side channels was accepted to <a class="news-venue" href="https://infocom2027.ieee-infocom.org/">IEEE INFOCOM 2027</a>.
 - <span class="news-date">[Nov. 2026]</span> Our work on <a href="https://arxiv.org/abs/2609.09794">private split fine-tuning for LLMs</a> will be presented at <a class="news-venue" href="https://www.nvidia.com/gtc/dc/">NVIDIA GTC DC 2026</a> (poster).
 - <span class="news-date">[Sept. 2026]</span> Our work on radar-enabled emergency communication was accepted to <a class="news-venue" href="https://milcom2026.ieee-milcom.org/">IEEE MILCOM 2026</a>.

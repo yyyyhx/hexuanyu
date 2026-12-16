@@ -1,5 +1,11 @@
 main:
 
+  - title: "AgentCreds: Workflow-Scoped Authorization for Autonomous Agents"
+    authors: "<strong class=\"my-name is-first-author\">Hexuan Yu</strong>, Betül Durak, Wenjing Lou, Satya Lokam"
+    venue: "USENIX Security Symposium"
+    year: 2027
+    notes: "To appear"
+
   - title: "Bitcoin Connection Hijacking via MAC-Layer Side Channels in Encrypted Wi-Fi Networks"
     authors: "Shaoyu Li, Chaoyu Zhang, <strong class=\"my-name\">Hexuan Yu</strong>, Md Mohaimin Al Barat, Yang Xiao, Y. Thomas Hou, Wenjing Lou"
     venue: "IEEE International Conference on Computer Communications (INFOCOM)"
