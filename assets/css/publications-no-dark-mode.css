@@ -53,7 +53,9 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li .periodical { font-size: 0.86rem; margin-bottom: 0; line-height: 1.4; }
 
-.publications ol.bibliography li .venue-name { color: var(--global-theme-color); font-weight: 600; }
+.publications ol.bibliography li .venue-abbr { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--global-theme-color); background-color: #F5F8FC; border: 1px solid #D7DEE7; border-radius: 4px; padding: 0.04rem 0.42rem; margin-right: 0.4rem; white-space: nowrap; }
+
+.publications ol.bibliography li .venue-name { color: var(--global-text-color-secondary); font-weight: 500; }
 
 .publications ol.bibliography li .venue-year { color: var(--global-text-color-secondary); }
 
